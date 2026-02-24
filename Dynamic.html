@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dynamic Secondary School, Kohalpur</title>
+  <meta name="description" content="Dynamic Secondary School, Kohalpur - PG to Grade 12 (Management & Education). NEB affiliated." />
+
+  <!-- Styles: variables for quick theming -->
+  <style>
+    :root{
+      --bg:#cecece;
+      --card:#dcdcdc;
+      --text:#0f1724;
+      --muted:#6b7280;
+      --primary:#0b6efd;
+      --accent:#126473;
+      --radius:12px;
+      --max-width:1100px;
+      --shadow: 0 8px 24px rgba(15,23,42,0.06);
+      --gap:18px;
+      --font-sans: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    /* Reset & base */
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:var(--font-sans);
+      background:linear-gradient(180deg,var(--bg),#1c5675);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:20px;
+      display:flex;
+      justify-content:center;
+    }
+
+    /* Layout container */
+    .site{
+      width:100%;
+      max-width:var(--max-width);
+      margin:0 auto;
+    }
+
+    /* Header */
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:var(--gap);
+      margin-bottom:18px;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      text-decoration:none;
+      color:var(--text);
+    }
+    .brand img{width:64px;height:64px;object-fit:cover;border-radius:10px;box-shadow:var(--shadow)}
+    .brand h1{font-size:1.15rem;margin:0}
+    nav ul{display:flex;gap:10px;list-style:none;padding:0;margin:0}
+    nav a{
+      text-decoration:none;color:var(--muted);padding:8px 12px;border-radius:10px;font-weight:600;
+    }
+    nav a:hover{background:rgba(11,110,253,0.08);color:var(--primary)}
+
+    /* Hero */
+    .hero{
+      display:grid;
+      grid-template-columns:1fr 360px;
+      gap:20px;
+      align-items:start;
+      margin-bottom:20px;
+    }
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow:var(--shadow);
+    }
+    .hero h2{margin:0 0 8px 0}
+    .muted{color:var(--muted)}
+    .small{font-size:0.92rem}
+
+    /* Stats */
+    .stats{display:flex;gap:12px;margin-top:12px}
+    .stat{flex:1;background:linear-gradient(180deg,#dcdff1,#8c9eae);padding:12px;border-radius:10px;text-align:center}
+    .stat strong{display:block;font-size:1.05rem}
+
+    /* Two-column content */
+    .columns{display:grid;grid-template-columns:1fr 360px;gap:20px;margin-bottom:18px}
+    .section-title{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+    .section-title h3{margin:0}
+
+    /* Grid gallery */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:12px;
+    }
+    .grid img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+
+    /* Staff */
+    .staff{display:flex;flex-wrap:wrap;gap:12px}
+    .teacher{display:flex;gap:12px;align-items:center;background:linear-gradient(180deg,oklab(71.004% 0.0013 -0.0087),#dae5f0);padding:10px;border-radius:10px;flex:1 1 320px}
+    .teacher img{width:72px;height:72px;border-radius:8px;object-fit:cover}
+
+    /* Footer */
+    footer{margin-top:18px;padding:16px;border-radius:12px;background:var(--card);box-shadow:var(--shadow);display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .social a{margin-left:8px;text-decoration:none;color:var(--muted)}
+
+    /* Buttons & inputs */
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--primary);color:#fff;text-decoration:none;font-weight:700}
+    input,select,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef8;margin-bottom:8px;font-size:0.95rem}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero,.columns{grid-template-columns:1fr}
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:640px){
+      nav ul{display:none}
+      .grid{grid-template-columns:1fr}
+      header{flex-direction:column;align-items:flex-start;gap:10px}
+    }
+  </style>
+</head>
+<body>
+  <div class="site" id="site-root">
+    <!-- Header -->
+    <header>
+      <a class="brand" href="#">
+        <img src="Logo.png" alt="Dynamic Secondary School Logo">
+        <div>
+          <h1>Dynamic Secondary School</h1>
+          <div class="small muted">Kohalpur, Banke — Established 2001 (2058 BS)</div>
+        </div>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="card">
+        <h2>Dynamic Secondary School, Kohalpur</h2>
+        <p class="muted">A reputable private institution affiliated with the National Examination Board (NEB) and approved by the Ministry of Education, Nepal. Education from Play Group to Grade 10, plus Plus Two in Management and Education streams.</p>
+
+        <div class="stats" role="list">
+          <div class="stat" role="listitem">
+            <div class="small muted">Established</div>
+            <strong>2001 AD (2058 BS)</strong>
+          </div>
+          <div class="stat" role="listitem">
+            <div class="small muted">Location</div>
+            <strong>Kohalpur, Banke</strong>
+          </div>
+          <div class="stat" role="listitem">
+            <div class="small muted">Affiliation</div>
+            <strong>NEB</strong>
+          </div>
+        </div>
+
+        <div style="margin-top:14px">
+          <a class="btn" href="#admissions">Apply / Enquire</a>
+          <a class="btn" href="#contact" style="background:var(--accent);margin-left:8px">Contact Us</a>
+        </div>
+      </div>
+
+      <!-- Quick contact card -->
+      <aside class="card" aria-labelledby="contact-card">
+        <h3 id="contact-card">Contact Information</h3>
+        <p class="muted small">Address, phone and email for admissions and general inquiries.</p>
+        <p style="margin:8px 0"><strong>Address</strong><br/>Kohalpur-10, Banke, Nepal</p>
+        <p style="margin:8px 0"><strong>Phone</strong><br/><a href="tel:+97781541126">+977 81 541126</a></p>
+        <p style="margin:8px 0"><strong>Email</strong><br/><a href="mailto:dynamickohalpur@gmail.com">dynamickohalpur@gmail.com</a></p>
+      </aside>
+    </section>
+
+    <!-- Main content columns -->
+    <div class="columns">
+      <main>
+        <!-- About -->
+        <section id="about" class="card" style="margin-bottom:12px">
+          <div class="section-title">
+            <h3>About Us</h3>
+          </div>
+          <p class="muted">Dynamic Secondary School, established in 2001 AD (2058 BS), is a reputable private academic institution located in Kohalpur, Banke. The school is affiliated with the National Examination Board (NEB) and approved by the Ministry of Education, Nepal. It offers education from Play Group (PG) to Grade 10, along with Plus Two programs in Management and Education streams.</p>
+          <p class="muted">The school is known for its commitment to quality education, experienced faculty, and a learning environment that blends academics, extracurricular activities, and modern teaching methodologies.</p>
+
+          <!-- Vision, Mission, Core Values -->
+          <div style="margin-top:12px">
+            <h4>Vision</h4>
+            <p class="muted">To become a leading educational institution in Banke district by providing holistic, student-centered, and future-oriented education.</p>
+
+            <h4>Mission</h4>
+            <ul class="muted small">
+              <li>To deliver quality education through interactive learning.</li>
+              <li>To develop responsible, skilled, and confident individuals.</li>
+              <li>To integrate modern teaching tools and real-world exposure.</li>
+            </ul>
+
+            <h4>Core Values</h4>
+            <ul class="muted small">
+              <li>Discipline</li>
+              <li>Academic Excellence</li>
+              <li>Creativity & Innovation</li>
+              <li>Respect & Responsibility</li>
+              <li>Student-Centered Learning</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Programs -->
+        <section id="programs" class="card" style="margin-bottom:12px">
+          <h3>Academic Programs</h3>
+
+          <h4>School Level (Play Group to Grade 10)</h4>
+          <ul class="muted small">
+            <li>Play Group and Nursery through Grade 10</li>
+            <li>NEB-based curriculum with focus on conceptual learning and discipline</li>
+            <li>Balanced academics, extracurricular growth, and regular assessments</li>
+          </ul>
+
+          <h4 style="margin-top:10px">Plus Two (Grade 11 & 12)</h4>
+          <p class="muted small">Affiliated to NEB. Streams offered:</p>
+          <ul class="muted small">
+            <li>Management</li>
+            <li>Education</li>
+          </ul>
+          <p class="muted small">The school is recognized for strong academic performance in NEB board examinations.</p>
+        </section>
+
+        <!-- Facilities -->
+        <section id="facilities" class="card" style="margin-bottom:12px">
+          <h3>Key Features & Facilities</h3>
+          <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px">
+            <div>
+              <h4>Academic Facilities</h4>
+              <ul class="muted small">
+                <li>Well-equipped Science Lab</li>
+                <li>Computer Lab with multimedia support</li>
+                <li>Library with journals and reference materials</li>
+                <li>Smart Board–enabled classrooms</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Student Support & Extracurricular</h4>
+              <ul class="muted small">
+                <li>Counseling services</li>
+                <li>Scholarship programs for deserving students</li>
+                <li>Sports, Dance & Music, Educational Tours</li>
+                <li>ECA & CCA programs and regular field visits</li>
+              </ul>
+            </div>
+          </div>
+
+          <h4 style="margin-top:10px">Infrastructure</h4>
+          <ul class="muted small">
+            <li>Spacious classrooms</li>
+            <li>Conference hall</li>
+            <li>Cafeteria</li>
+            <li>Safe and disciplined environment</li>
+          </ul>
+        </section>
+
+        <!-- Achievements -->
+        <section id="achievements" class="card" style="margin-bottom:12px">
+          <h3>Achievements</h3>
+          <ul class="muted small">
+            <li>Strong performance in NEB board examinations</li>
+            <li>High student enrollment compared to other schools in Banke</li>
+            <li>Recognized for quality education and disciplined environment</li>
+          </ul>
+        </section>
+
+        <!-- Admissions -->
+        <section id="admissions" class="card" style="margin-bottom:12px">
+          <h3>Admission Information</h3>
+
+          <h4>Eligibility</h4>
+          <ul class="muted small">
+            <li>PG to Grade 10: Age-appropriate placement</li>
+            <li>Grade 11: NEB SEE pass certificate</li>
+          </ul>
+
+          <h4>Admission Process</h4>
+          <ol class="muted small">
+            <li>Form submission</li>
+            <li>Entrance test</li>
+            <li>Interview with student & guardian</li>
+            <li>Final selection based on merit</li>
+          </ol>
+
+          <h4>Scholarships</h4>
+          <ul class="muted small">
+            <li>Merit-based scholarships</li>
+            <li>Need-based scholarships</li>
+            <li>Special scholarships for outstanding SEE performers</li>
+          </ul>
+
+          <!-- Simple admissions form (client-side placeholder) -->
+          <form id="admission-form" style="margin-top:10px">
+            <label class="small muted">Student Full Name</label>
+            <input type="text" name="name" placeholder="Student full name" />
+
+            <label class="small muted">Applying For</label>
+            <select name="grade">
+              <option>Play Group</option>
+              <option>Nursery</option>
+              <option>Grade 1</option>
+              <option>Grade 10</option>
+              <option>Grade 11 (Plus Two)</option>
+            </select>
+
+            <label class="small muted">Parent / Guardian Email</label>
+            <input type="email" name="email" placeholder="parent@example.com" />
+
+            <label class="small muted">Phone</label>
+            <input type="tel" name="phone" placeholder="+977 98XXXXXXXX" />
+
+            <button type="button" class="btn" onclick="submitAdmission()">
+<a href="mailto:dynamickohalpur@gmail.com" > Submit Inquiry </a></button>
+            <div id="form-msg" class="small muted" style="margin-top:8px"></div>
+          </form>
+        </section>
+      </main>
+
+      <!-- Right column: gallery, quick facts, staff -->
+      <aside>
+        <section id="gallery" class="card" style="margin-bottom:12px">
+          <h3>Campus Gallery</h3>
+          <div class="grid" aria-live="polite">
+            <img src="campus.jpg" alt="Campus view 1" />
+            <img src="class.jpg" alt="Classroom" />
+            <img src="Libery.jpg" alt="Library" />
+            <img src="bio.jpg" alt="Science lab" />
+            <img src="feild.jpg" alt="Sports field" />
+            <img src="halll.jpg" alt="Auditorium" />
+          </div>
+          <p class="small muted" style="margin-top:8px">Some of the view inside school </p>
+        </section>
+
+        <section id="staff" class="card" style="margin-bottom:12px">
+          <h3>Teaching & Learning</h3>
+          <p class="muted small">The school emphasizes interactive teaching methods, smart board–based digital learning, practical exposure through field visits, and regular assessments with feedback.</p>
+
+          <h4 style="margin-top:10px">Key Staff</h4>
+          <div class="staff">
+            <div class="teacher">
+              <img src="Principal.jpg" alt="Principal" />
+              <div>
+                <strong>Principal</strong>
+                <div class="small muted">Leadership & academic oversight</div>
+              </div>
+            </div>
+
+            <div class="teacher">
+              <img src="Vice.jpg" alt="Vice Principal" />
+              <div>
+                <strong>Vice Principal</strong>
+                <div class="small muted">Assessments</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h3>Quick Facts</h3>
+          <ul class="muted small">
+            <li>Affiliated: National Examination Board (NEB)</li>
+            <li>Streams: Management, Education (Plus Two)</li>
+            <li>Approved by: Ministry of Education, Nepal</li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div>
+        <strong>Dynamic Secondary School</strong>
+        <div class="small muted">Kohalpur, Banke — +977 81 541126 — dynamickohalpur@gmail.com</div>
+      </div>
+      <div style="text-align:right">
+        <div class="small muted">Follow us</div>
+        <div class="social" aria-hidden="false">
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Twitter">TW</a>
+          <a href="#" aria-label="Instagram">IG</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Minimal JavaScript for interactivity and easy debugging -->
+  <script>
+    // Simple form handler placeholder
+    function submitAdmission(){
+      const msg = document.getElementById('form-msg');
+      msg.textContent = 'Thank you. Your inquiry has been recorded. We will contact you shortly.';
+      // TODO: Replace with real submission logic (fetch to server endpoint or form action).
+      // For debugging: open browser console to inspect form values.
+      // Example debug:
+      // const form = document.getElementById('admission-form') || document.querySelector('form');
+      // console.log('Form values', new FormData(form));
+    }
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', function(e){
+        const href = this.getAttribute('href');
+        if(href === '#') return;
+        const target = document.querySelector(href);
+        if(target){
+          e.preventDefault();
+          target.scrollIntoView({behavior:'smooth',block:'start'});
+        }
+      });
+    });
+
+    // Accessibility: show focus outlines for keyboard users
+    (function(){
+      function handleFirstTab(e){
+        if(e.key === 'Tab'){
+          document.documentElement.classList.add('user-is-tabbing');
+          window.removeEventListener('keydown', handleFirstTab);
+        }
+      }
+      window.addEventListener('keydown', handleFirstTab);
+    })();
+  </script>
+</body>
+</html>
